@@ -1,0 +1,73 @@
+[
+{
+  "Nombre": "Hoja Afilada",
+  "Descripcion": "Tira hojas afiladas",
+  "Potencia": 10,
+  "Tipo": 1,
+  "Afecta": 1
+},
+{
+  "Nombre": "Drenadoras",
+  "Descripcion": "Enreda al pokemon",
+  "Potencia": 6,
+  "Tipo": 1,
+  "Afecta": 2
+},
+{
+  "Nombre": "Placaje",
+  "Descripcion": "Empujon",
+  "Potencia": 5,
+  "Tipo": 0,
+  "Afecta": 1
+},
+{
+  "Nombre": "latigo",
+  "Descripcion": "Se mueve un poco para bajar la defensa",
+  "Potencia": 4,
+  "Tipo": 0,
+  "Afecta": 2
+},
+{
+  "Nombre": "Ascuas",
+  "Descripcion": "Escupe ascuas",
+  "Potencia": 6,
+  "Tipo": 2,
+  "Afecta": 1
+},
+{
+  "Nombre": "Gas",
+  "Descripcion": "Llena el espacio de gas para despues explosionarlo",
+  "Potencia": 10,
+  "Tipo": 2,
+  "Afecta": 2
+},
+{
+  "Nombre": "Pistola de agua",
+  "Descripcion": "Chorrazo de agua",
+  "Potencia": 7,
+  "Tipo": 3,
+  "Afecta": 1
+},
+{
+  "Nombre": "Lluvia",
+  "Descripcion": "Hace caer agua del cielo",
+  "Potencia": 8,
+  "Tipo": 3,
+  "Afecta": 3
+},
+{
+  "Nombre": "Impactrueno",
+  "Descripcion": "Electrocuta",
+  "Potencia": 10,
+  "Tipo": 4,
+  "Afecta": 1
+},
+{
+  "Nombre": "Centellas",
+  "Descripcion": "Ilumina toda la escena ",
+  "Potencia": 4,
+  "Tipo": 4,
+  "Afecta": 3
+}
+
+]

@@ -1,0 +1,28 @@
+[
+{
+  "Nombre": "Bulbasaur",
+  "Tipo": "Planta",
+  "Id": 1,
+  "Descripcion": "Es bulbasaur"
+},
+{
+  "Nombre": "Charmander",
+  "Tipo": "Fuego",
+  "Id": 2,
+  "Descripcion": "Es charchar"
+},
+{
+  "Nombre": "Squirtle",
+  "Tipo": "Agua",
+  "Id": 3,
+  "Descripcion": "Squero"
+},
+{
+  "Nombre": "Pikachu",
+  "Tipo": "Electrico",
+  "Id": 4,
+  "Descripcion": "Muy prota"
+}
+
+]
+
